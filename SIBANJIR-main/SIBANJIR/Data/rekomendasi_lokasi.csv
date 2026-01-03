@@ -1,0 +1,10 @@
+lokasi_keyword,tinggi_min,tinggi_max,rekomendasi
+sungai,0,29,Monitoring debit sungai
+sungai,30,69,Siaga pintu air & warga sekitar
+sungai,70,999,Evakuasi & koordinasi BPBD
+perumahan,0,29,Monitoring lingkungan
+perumahan,30,69,Siaga warga & logistik
+perumahan,70,999,Evakuasi warga & buka posko
+jalan,0,29,Pantau genangan
+jalan,30,69,Alihkan arus lalu lintas
+jalan,70,999,Tutup akses & evakuasi
